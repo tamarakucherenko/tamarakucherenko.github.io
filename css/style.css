@@ -1,0 +1,95 @@
+/*
+Original design: andreas01 (v3.1 - Sep 11, 2012) - A free xhtml/css website template by Andreas Viklund.
+For more information, see http://andreasviklund.com/templates/andreas01/
+*/
+
+/* These set properties for the html tags body, ul, a, and p */
+html {overflow-y: scroll;height:100%;}
+
+body {height: 100%; width: 90%; background:#ffffff top center repeat-y; color:#404040; font: Verdana,Tahoma,Arial,sans-serif; margin:0 auto; padding:0;}
+
+ul {list-style-type:none;}
+/* This contains the default color for html links */
+a {font-size:100%; font-weight: bold; background-color:inherit; color:#008080; text-decoration:none;}
+
+/* This contains the default hover color for links */
+
+a:hover {background-color:inherit; color:#008080; text-decoration:underline;}
+p {margin:0% 0% 1.3% 0%;}
+
+/* We broke the top part into two columns, one with your name information 
+ * and one with your picture. If you want to see how this partitions the
+ * page, enter "border: 1px solid #000000;" into the curly braces and
+ * lower the width a bit.*/
+
+#info {height:250px; overflow:hidden;}
+.infon {height: 475px; border-bottom: 2px solid #008080; overflow:hidden;}
+.infonB {height: 375px; border-bottom: 2px solid #008080; overflow:hidden;}
+.column1 {float: left; width: 56%; margin: 1%; overflow:auto;}
+.column2 {float: left; width: 40%; margin: 1%; overflow:auto;}
+.columnA {float: left; width: 44%; margin: 1%; overflow:auto;}
+.columnB {float: left; width: 52%; margin: 1%; overflow:auto;}
+/* columncontainer is a fix for the border situation.*/
+
+/* You can change the color and size of your name below. For colors, use
+ * http://www.w3schools.com/colors/colors_picker.asp */
+
+#fullname {text-align: left; background-color:inherit; color: #008080; font-size:325%;}
+
+/* The next one controls the style of the part that says "Assistant   *
+ * Professor". If you want all of the rest to have the same style,    *
+ * this can be accomplished via "#position,...,#workemail {...}       *
+ * The padding was inserted into #position to separate it from your   *
+ * name a bit */
+
+#position {padding: 1.4% 0% 0% 0%; text-align: left; background-color:inherit; color:#000000; font-size:125%;}
+
+#department a {text-align: left; background-color:inherit; color:#008080; font-size:125%;}
+
+#college {text-align: left; background-color:inherit; color:#000000; font-size:125%;}
+
+#workemail a {text-align: left; background-color:inherit; color:#008080; font-size:125%;}
+
+/* Everything below here is for the stuff below your name and picture */
+/* The color for #wrap controls the color of the text of the menu */
+
+#wrap {border-top: 3px solid #008080; background:#ffffff; color:#404040; margin:0 auto;overflow:auto; width=100%;}
+
+/* The padding I put in is an attempt to get the positioning of the left *
+ * menu to look reasonable compared to the text of your publications and *
+ * background info. */
+
+#leftside {position: relative; clear: left; height: 5em; float:left; margin: 1% 1% 1% 1%; padding: 0% 1% 1% 1%; width: 10%;}
+
+#leftside li {line-height: 1.2em;}
+#leftside ul.avmenu {display: block; list-style: none; margin: 0% 0% 3% 0%; padding: 0;}
+
+/* The background color is what makes the menu look like rectangular *
+ * bars. */
+
+#leftside ul.avmenu li a {background-color:#f4f4f4; border-left:4px solid #ccc; color:#505050; float:left; font-weight:700; margin-bottom: 2%; padding: 5px 1px 5px 5px; text-decoration:none; width:96%;}
+
+/* border-left: 4px solid #008080 is what you would change if you'd like *
+ * the little sliver of a rectangle to change in size or color when you  *
+ * hover over a menu item. */
+
+#leftside ul.avmenu li a:hover,#leftside ul.avmenu li a.current {background-color:#eaeaea; border-left:4px solid #008080; color:#505050;}
+
+/* This is the color (and positioning) of the text of publications and your background bit. */
+
+#contentwide {float: left; border-left:1px solid #e0e0e0; line-height:1.5em; width: 78%; margin: 1% 1% 1% 1%; padding: 0.5em 2% 0.5em 2%}
+
+/* These appear to be unused... */
+.left {float:left; margin:3px 10px 2px 0;}
+.right {float:right; margin:2px 0 2px 10px;}
+.textright {text-align:right; margin:5px 0;}
+.center {text-align:center;}
+.small {font-size:0.8em;}
+.bold {font-weight:700;}
+.timestamp {font-size:1.2em; margin:-5px 0 15px 10px;}
+.timestamp a {font-weight:400;}
+.announce {background-color:#f4f4f4; border-left:4px solid #ccc; clear:left; color:#505050; font-size:0.9em; line-height:1.5em; margin:10px 0 15px; padding:7px 5px 2px 5px; width:126px;}
+.announce p {margin:10px 0 0; padding:0;}
+.postinfo {background-color:#f4f4f4; border-left:4px solid #ccc; color:#606060; font-size:0.9em; line-height:1.4em; margin:1px 0 20px; padding:8px 5px 8px 8px;}
+.clearing {clear:left; margin:0; padding:0; visibility:hidden;}
+.hide {display:none;}
